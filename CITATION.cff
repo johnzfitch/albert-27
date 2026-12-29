@@ -10,6 +10,7 @@ authors:
     orcid: "https://orcid.org/0009-0007-7953-1531"
 version: 1.0.0
 date-released: 2026-12-28
+doi: 10.5281/zenodo.25740802
 repository-code: "https://github.com/johnzfitch/albert-27"
 license:
   - CC-BY-4.0
@@ -24,6 +25,7 @@ keywords:
   - "central charge 26"
 preferred-citation:
   type: article
+  doi: 10.5281/zenodo.25740802
   title: "Albert 27: The Cartan–Albert cubic, two exceptional reconstructions, and chiral realizations at c = ±26"
   authors:
     - family-names: Fitch
