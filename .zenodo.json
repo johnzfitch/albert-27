@@ -1,0 +1,34 @@
+{
+  "title": "Albert 27: The Cartan–Albert cubic, two exceptional reconstructions, and chiral realizations at c = ±26",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>The Albert algebra J = H<sub>3</sub>(𝕆) consists of the Hermitian 3 × 3 matrices over the octonions and has dimension 27. Its trace-free part V = J<sub>0</sub> has dimension 26. The automorphism group F<sub>4</sub> preserves on V the trace form q and a cubic tensor d, the polarized determinant. We describe the finite geometry that (V, q, d) reconstructs, and we determine where d is found in four natural chiral realizations at central charge c = ±26.</p><p>The derivative of the determinant at the unit identifies V canonically with T<sub><strong>1</strong></sub>(E<sub>6(−26)</sub>/F<sub>4</sub>). Restricted to V and scaled to Φ = 3√6N|<sub>V</sub>, the determinant is Cartan’s exceptional isoparametric cubic. It parametrizes S(V)/F<sub>4</sub> ≅ [−1, 1], with focal leaves ±𝕆P<sup>2</sup> and regular leaves F<sub>4</sub>/Spin(8). From q and d we recover the projected Jordan product, and so J itself. The commutators of Jordan multiplications span 𝔣<sub>4</sub>, and with them we recover 𝔢<sub>6(−26)</sub> = 𝔣<sub>4</sub> ⊕ V, in which the Jordan associator is the curvature operator of the symmetric space. A module of dimension 273 is left over. It is at the same time the kernel of the curvature projection, the tangent space to the orbit of Albert markings (the tensors equivalent to d), and the Jacobi nullity of the focal Cayley plane. The same holds in all four magical rows, over ℝ, ℂ, ℍ and 𝕆.</p><p>In the rank-26 Heisenberg algebra, the algebra of 26 free bosons, d is a primary marking of weight three. At level nine it is the unique self-intertwiner of the F<sub>4</sub>-module with top V. In the universal algebra V<sup>k</sup>(𝔢<sub>6</sub>), k ≠ −12, it is a primary, and its image in the simple quotient L<sub>k</sub>(𝔢<sub>6</sub>) vanishes exactly for k ∈ {0, −3, −6}. So it is nonzero in L<sub>6</sub>(𝔢<sub>6</sub>), and null at the level of the conformal embedding L<sub>−3</sub>(𝔣<sub>4</sub>) ⊂ L<sub>−3</sub>(𝔢<sub>6</sub>). The critical central charge therefore permits an Albert marking of a Euclidean theory of 26 bosons, but does not select one canonically. No real radial background charge makes the full determinant on J a weight-three primary at c = 26.</p><p>This record has the paper (PDF and LaTeX source) with its code and stored outputs. Lean 4 proofs of results of the paper are in the repository <a href=\"https://github.com/johnzfitch/lean-proofs\">lean-proofs</a>. The paper is licensed CC BY 4.0; the code is MIT-licensed, as stated in the LICENSE file.</p>",
+  "creators": [
+    {
+      "name": "Fitch, John Zachary",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0007-7953-1531"
+    }
+  ],
+  "version": "v1.0.0",
+  "publication_date": "2026-12-28",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Albert algebra",
+    "Cartan cubic",
+    "isoparametric hypersurfaces",
+    "F4",
+    "E6",
+    "vertex operator algebras",
+    "central charge 26"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/johnzfitch/lean-proofs",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}

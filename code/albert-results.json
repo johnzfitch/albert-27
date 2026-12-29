@@ -1,0 +1,37 @@
+{
+ "octonion norm multiplicative": "ok",
+ "Jordan identity, associative trace form": "ok",
+ "X o X# = N(X)1  and  (X#)# = N(X)X": "ok",
+ "d totally symmetric; d(x,x,x) = 3N(x); grad_q N = x*x": "ok",
+ "d is q-traceless:  d_{ij}^{ j} = 0": "ok",
+ "q(x*x, x*x) = (1/6) q(x,x)^2": "ok",
+ "Delta_q (N|_V) = 0": "ok",
+ "=> |grad Phi|^2 = 54*(1/6)|x|^4 = 9|x|^4 for Phi = 3 sqrt6 N": "ok",
+ "N(3p-1) = 2, q(3p-1,3p-1) = 6  =>  Phi = 1": "ok",
+ "Phi(x(theta)) = cos 3theta  (eigenvalue-product identity)": "ok",
+ "(|x|^2-|y|^2, 2 x-bar y) has norm |u|^4  =>  S^15 -> S^8": "ok",
+ "sum_j e_j o e_j = (26/3) 1": "ok",
+ "sum_j e_j o (y o e_j) = (8/3) y": "ok",
+ "sum_j D_{y,e_j} e_j = 6 y": "ok",
+ "tr_J(L_xL_y) = 3q = 6<L_x,L_y>  =>  kappa = 1/2": "ok",
+ "sum_j D_{x*e_j, e_j} = 0  in f_4": "ok",
+ "sum_j D_{y,e_j}(x*e_j) = 3 (x*y)                 [c1 = 3]": "ok",
+ "sum_j D_{y,x*e_j} e_j  = 3 (x*y)                 [c3 = 3]": "ok",
+ "kappa": "1/2",
+ "mode_coefficient": {
+  "-3": "0",
+  "3": "27/2",
+  "6": "27",
+  "9": "45",
+  "12": "135/2"
+ },
+ "(x*x)*x = q(x,x)x/6 and its polarization": "ok",
+ "D_{y,z}u in terms of q and *": "ok",
+ "contractions 0, 7/3, -1, -1": "ok",
+ "d_{ijk}d^{ijk} = 182/3": "ok",
+ "_meta": {
+  "python": "3.14.6",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "script_sha256": "af8baac10a7cce1859ab1e16d201641301fbb79d6f99e4fb5c17ebdb0ff604b4"
+ }
+}

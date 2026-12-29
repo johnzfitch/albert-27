@@ -1,0 +1,25 @@
+  C: dim    1  C2 = 0     mult of W = 0
+  C: dim    3  C2 = 8/3   mult of W = 0
+  C: dim    3  C2 = 8/3   mult of W = 0
+  C: dim    8  C2 = 6     mult of W = 1
+  C: dim    6  C2 = 20/3  mult of W = 0
+  C: dim    6  C2 = 20/3  mult of W = 0
+  C: dim   15  C2 = 32/3  mult of W = 0
+  C: dim   15  C2 = 32/3  mult of W = 0
+  C: dim   10  C2 = 12    mult of W = 1
+  C: dim   10  C2 = 12    mult of W = 1
+C index 8 nullity 20
+  H: dim    1  C2 = 0     mult of W = 0
+  H: dim    6  C2 = 7     mult of W = 0
+  H: dim   14  C2 = 12    mult of W = 1
+  H: dim   14  C2 = 15    mult of W = 0
+  H: dim   21  C2 = 16    mult of W = 0
+  H: dim   64  C2 = 21    mult of W = 0
+  H: dim   70  C2 = 24    mult of W = 1
+H index 14 nullity 70
+  O: dim    1  C2 = 0     mult of W = 0
+  O: dim   26  C2 = 12    mult of W = 1
+  O: dim   52  C2 = 18    mult of W = 0
+  O: dim  273  C2 = 24    mult of W = 1
+O index 26 nullity 273
+R: SO(3)/O(2), W = weight 2; V_l contains W once iff l >= 2; C2 = l(l+1), Killing fields l = 3 -> index 5, nullity 7

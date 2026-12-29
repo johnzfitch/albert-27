@@ -1,0 +1,7 @@
+dim g, L^2, L^3, L^4, L^6: 52 1326 22100 270725 20358520
+[L^k g : 1], k=0..6 : [1, 0, 0, 1, 0, 0, 0]   (the generators of (L g)^F4 have degrees 3, 11, 15, 23)
+[L^k g : g], k=0..5 : [0, 1, 1, 0, 1, 1]
+dim V_1, V_2, V_3 = 1326 273429 21511750
+dim of F4-invariants in V_1, V_2, V_3 = 0 1 1
+lattice count of dim V_1, V_2, V_3   = 1326 273429 21511750
+PASS: the only F4-invariant state of weight 3 is dT, so V_{D26} has no F4-invariant weight-three primary

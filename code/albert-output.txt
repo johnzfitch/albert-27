@@ -1,0 +1,49 @@
+=== 0.  the model ===
+  octonion norm multiplicative                        ok
+  Jordan identity, associative trace form             ok
+  X o X# = N(X)1  and  (X#)# = N(X)X                  ok
+
+=== 1.  the projected square is the gradient of the determinant ===
+  d totally symmetric; d(x,x,x) = 3N(x); grad_q N = x*xok
+  d is q-traceless:  d_{ij}^{ j} = 0                  ok
+
+=== 2.  Theorem A: the Cartan-Munzner equations ===
+  q(x*x, x*x) = (1/6) q(x,x)^2                        ok
+  Delta_q (N|_V) = 0                                  ok
+  => |grad Phi|^2 = 54*(1/6)|x|^4 = 9|x|^4 for Phi = 3 sqrt6 Nok
+
+=== 3.  Theorem A: the singular level sets ===
+  N(3p-1) = 2, q(3p-1,3p-1) = 6  =>  Phi = 1          ok
+  Phi(x(theta)) = cos 3theta  (eigenvalue-product identity)ok
+
+=== 4.  spinor squaring is the octonionic Hopf quadratic ===
+  (|x|^2-|y|^2, 2 x-bar y) has norm |u|^4  =>  S^15 -> S^8ok
+
+=== 5.  the Casimir-type contractions ===
+  sum_j e_j o e_j = (26/3) 1                          ok
+  sum_j e_j o (y o e_j) = (8/3) y                     ok
+  sum_j D_{y,e_j} e_j = 6 y                           ok
+  tr_J(L_xL_y) = 3q = 6<L_x,L_y>  =>  kappa = 1/2     ok
+  sum_j D_{x*e_j, e_j} = 0  in f_4                    ok
+
+=== 6.  the level-six constants ===
+  sum_j D_{y,e_j}(x*e_j) = 3 (x*y)                 [c1 = 3]ok
+  sum_j D_{y,x*e_j} e_j  = 3 (x*y)                 [c3 = 3]ok
+
+  with <L_x,L_y> = kappa q(x,y) and kappa = 1/2  (see reps.py):
+  X_{x,1} W_d^{E6}          = ((k+6)/4) sum_j X_{x*e^j,-1} X_{e_j,-1}|0>
+  X_{y,1} X_{x,1} W_d^{E6}  = ((k+3)(k+6)/4) X_{x*y,-1}|0>
+      k =  -3:   (k+3)(k+6)/4 = 0
+      k =   3:   (k+3)(k+6)/4 = 27/2
+      k =   6:   (k+3)(k+6)/4 = 27
+      k =   9:   (k+3)(k+6)/4 = 45
+      k =  12:   (k+3)(k+6)/4 = 135/2
+
+=== 7.  the polarized eiconal identity and its contractions ===
+  (x*x)*x = q(x,x)x/6 and its polarization            ok
+  D_{y,z}u in terms of q and *                        ok
+  contractions 0, 7/3, -1, -1                         ok
+  d_{ijk}d^{ijk} = 182/3                              ok
+
+script sha256 = af8baac10a7cce1859ab1e16d201641301fbb79d6f99e4fb5c17ebdb0ff604b4
+wrote albert-results.json -- all assertions passed

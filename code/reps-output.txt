@@ -1,0 +1,166 @@
+F4: 48 roots, |W| = 1152, 2*rho = (11, 5, 3, 1)
+    fundamental weights / dimensions:
+      omega_1 = (2, 2, 0, 0)   dim = 52
+      omega_2 = (4, 2, 2, 0)   dim = 1274
+      omega_3 = (3, 1, 1, 1)   dim = 273
+      omega_4 = (2, 0, 0, 0)   dim = 26
+
+=== F4: the 26 ===
+    (0, 0, 0, 1)   x1   dim 26
+    TOTAL 26   [expected 26]
+
+=== F4: the adjoint 52 ===
+    (1, 0, 0, 0)   x1   dim 52
+    TOTAL 52   [expected 52]
+
+=== F4: Sym^2(26) ===
+    (0, 0, 0, 0)   x1   dim 1
+    (0, 0, 0, 1)   x1   dim 26
+    (0, 0, 0, 2)   x1   dim 324
+    TOTAL 351   [expected 351]
+
+=== F4: Lambda^2(26) ===
+    (1, 0, 0, 0)   x1   dim 52
+    (0, 0, 1, 0)   x1   dim 273
+    TOTAL 325   [expected 325]
+
+=== F4: Sym^3(26) ===
+    (0, 0, 0, 0)   x1   dim 1
+    (0, 0, 0, 1)   x1   dim 26
+    (0, 0, 1, 0)   x1   dim 273
+    (0, 0, 0, 2)   x1   dim 324
+    (0, 0, 0, 3)   x1   dim 2652
+    TOTAL 3276   [expected 3276]
+
+=== F4: Sym^2(f4) ===
+    (0, 0, 0, 0)   x1   dim 1
+    (0, 0, 0, 2)   x1   dim 324
+    (2, 0, 0, 0)   x1   dim 1053
+    TOTAL 1378   [expected 1378]
+
+=== F4: Lambda^2(f4) ===
+    (1, 0, 0, 0)   x1   dim 52
+    (0, 1, 0, 0)   x1   dim 1274
+    TOTAL 1326   [expected 1326]
+
+[*] Sym^3(f4): 24804 monomials ...
+
+=== F4: Sym^3(f4) ===
+    (1, 0, 0, 0)   x1   dim 52
+    (0, 0, 1, 0)   x1   dim 273
+    (0, 1, 0, 0)   x1   dim 1274
+    (1, 0, 0, 2)   x1   dim 10829
+    (3, 0, 0, 0)   x1   dim 12376
+    TOTAL 24804   [expected 24804]
+
+=== F4: f4 tensor f4 ===
+    (0, 0, 0, 0)   x1   dim 1
+    (1, 0, 0, 0)   x1   dim 52
+    (0, 0, 0, 2)   x1   dim 324
+    (2, 0, 0, 0)   x1   dim 1053
+    (0, 1, 0, 0)   x1   dim 1274
+    TOTAL 2704   [expected 2704]
+
+=== F4: grade-3 universal affine vacuum module ===
+    (0, 0, 0, 0)   x1   dim 1
+    (1, 0, 0, 0)   x3   dim 52
+    (0, 0, 1, 0)   x1   dim 273
+    (0, 0, 0, 2)   x1   dim 324
+    (2, 0, 0, 0)   x1   dim 1053
+    (0, 1, 0, 0)   x2   dim 1274
+    (1, 0, 0, 2)   x1   dim 10829
+    (3, 0, 0, 0)   x1   dim 12376
+    TOTAL 27560   [expected 27560]
+
+--- grade-3 invariants and the 26 ---
+    (Sym^3 f4)^F4      = 0
+    (f4 tensor f4)^F4  = 1
+    (f4)^F4            = 0
+    dim (V^univ_3)^F4  = 1
+    [V^univ_3 : V(w4)] = 0
+    dim (Sym^3 26)^F4  = 1
+
+--- Casimir data (long roots normalised to squared length 2) ---
+    C_2(26) = 12   C_2(adjoint) = 18  (2h^vee = 18)
+    index(26) = dim*C2/dim g = 6
+    Delta_26(k) = C_2/(2(k+9)) = 6/(k+9)
+      k = -3  ->  Delta = 1
+      k =  3  ->  Delta = 1/2
+      k =  9  ->  Delta = 1/3
+
+B4: 32 roots, |W| = 384
+
+=== Spin(9): the spinor 16 ===
+    (0, 0, 0, 1)   x1   dim 16
+    TOTAL 16   [expected 16]
+
+=== Spin(9): Sym^2(16) ===
+    (0, 0, 0, 0)   x1   dim 1
+    (1, 0, 0, 0)   x1   dim 9
+    (0, 0, 0, 2)   x1   dim 126
+    TOTAL 136   [expected 136]
+
+=== Spin(9): Lambda^2(16) ===
+    (0, 1, 0, 0)   x1   dim 36
+    (0, 0, 1, 0)   x1   dim 84
+    TOTAL 120   [expected 120]
+
+=== Spin(9): the vector 9 ===
+    (1, 0, 0, 0)   x1   dim 9
+    TOTAL 9   [expected 9]
+
+=== F4: f4 tensor 26 ===
+    (0, 0, 0, 1)   x1   dim 26
+    (0, 0, 1, 0)   x1   dim 273
+    (1, 0, 0, 1)   x1   dim 1053
+    TOTAL 1352   [expected 1352]
+
+--- the two vanishing statements behind the level-six and level-(-3) results ---
+    (f4 tensor 26)^F4        = 0          (needed: 0)
+    [Sym^2(f4) : V(w4)=26]   = 0          (needed: 0)
+
+--- level of every constituent of 26 tensor 26 (Kac-Walton input) ---
+    (0, 0, 0, 0)   dim 1     x1   level 0
+    (0, 0, 0, 1)   dim 26    x1   level 1
+    (1, 0, 0, 0)   dim 52    x1   level 2
+    (0, 0, 1, 0)   dim 273   x1   level 2
+    (0, 0, 0, 2)   dim 324   x1   level 2
+    maximal level occurring = 2;  WZW level k = 9, k + h^vee = 18
+    every (lam+rho, theta^vee) = level + 8 <= 10 < 18, so lam+rho is
+    interior to the level-18 alcove: no affine reflection contributes.
+    N^(9) w4_{w4 w4} = T^w4_{w4 w4} = 1
+
+E6: 72 roots, |W| = 51840
+    fundamental weights / dimensions:
+      omega_1   dim = 27
+      omega_2   dim = 78
+      omega_3   dim = 351
+      omega_4   dim = 2925
+      omega_5   dim = 351
+      omega_6   dim = 27
+
+--- E6 Casimir data (roots normalised to squared length 2) ---
+    C_2(27) = 52/3      C_2(adjoint) = 24   (2 h^vee = 24)
+    tr_27(ab) = x <a,b> with x = dim * C_2 / dim g = 6
+    c_e6(6) = 6*78/(6+12) = 26;  c_e6(-3) = -26
+
+--- the constant kappa ---
+    on R1 :  C_2(27) = (26/3)/kappa   =>  kappa = 1/2
+    on V  :  C_2(27) =? C_2^{f4}(26) + (8/3)/kappa = 12 + 16/3 = 52/3
+    consistent, and the agreement is the statement that F4 sits in E6
+    with embedding index 1 (as the level-preserving conformal embedding needs).
+    So <L_x, L_y> = (1/2) q(x,y), and the level-k mode coefficient
+    (1/2)(k*kappa + 3)(2 k*kappa + 3) = (k+6)(k+3)/4:
+        k =  -3 ->  0
+        k =   3 ->  27/2
+        k =   6 ->  27
+        k =   9 ->  45
+
+--- so(V_A)/Der H_3(A), dimensions from root counts ---
+    R: dim V = 5   dim so = 10   dim Der = 3   quotient = 7
+    C: dim V = 8   dim so = 28   dim Der = 8   quotient = 20
+    H: dim V = 14  dim so = 91   dim Der = 21  quotient = 70
+    O: dim V = 26  dim so = 325  dim Der = 52  quotient = 273
+
+script sha256 = 05468db39aa5a655c7304612b9d3023de1ff2bc437ef3973abb1371e26b688be
+wrote results.json
